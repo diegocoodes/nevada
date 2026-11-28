@@ -52,6 +52,10 @@
   margin: 0;
 }
 
+.ppf .metric dt {
+  overflow-wrap: anywhere;
+}
+
 .value {
   order: 1;
   font-family: "Retem Display", sans-serif;
@@ -176,12 +180,12 @@
 }
 
 @container (min-width: 440px) {
-  .metrics {
+  .panel:not(.ppf):not(.compact) .metrics {
     grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 0;
   }
 
-  .panel:not(.compact) .metric + .metric {
+  .panel:not(.compact):not(.ppf) .metric + .metric {
     border-left: 1px solid var(--film-divider);
   }
 }

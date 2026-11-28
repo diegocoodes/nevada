@@ -1,4 +1,9 @@
-import type { Category, FilmPerformance, Product } from "@/types/store";
+import type {
+  Category,
+  FilmPerformance,
+  PpfPerformance,
+  Product,
+} from "@/types/store";
 
 export const nevadaPerformanceSource = "https://bynevada.com/pelicula-solar/";
 
@@ -9,6 +14,7 @@ type NevadaLine = {
   category: string;
   prices: [number, number, number, number];
   performance?: FilmPerformance;
+  ppfPerformance?: PpfPerformance;
   artwork: NonNullable<Product["artwork"]>;
 };
 
@@ -81,6 +87,14 @@ const nevadaLines: NevadaLine[] = [
     description: "Película de proteção de pintura da linha Nevada Clear.",
     category: "ppf",
     prices: [38000, 285000, 570000, 1140000],
+    ppfPerformance: {
+      thickness: "7,5 mil",
+      finish: "Brilhante",
+      selfHealing: "Por calor",
+      warranty: "10 anos",
+      warrantyDetails:
+        "Garantia do fabricante, sujeita às condições de aplicação, registro e cobertura.",
+    },
     artwork: {
       headline: "Proteção de pintura",
       technology: "PPF",
@@ -135,7 +149,7 @@ export function getNevadaProducts(categories: Category[]): Product[] {
           : []),
         "Índices de referência da linha; variam conforme a tonalidade. Confirme largura, tonalidade, disponibilidade e condições de aplicação e garantia no atendimento.",
       ].join("\n"),
-      performance: line.performance,
+      performance: line.performance ?? line.ppfPerformance,
       artwork: line.artwork,
       categoryId: category.id,
       category,

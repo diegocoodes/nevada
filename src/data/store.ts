@@ -261,6 +261,20 @@ export const products: Product[] = [
     id: "cmv1n3xcs000e48tbqpm8vdmy",
     slug: "ppf-nevada-satin",
     name: "PPF Nevada Satin",
+    brand: "nevada",
+    artwork: {
+      headline: "Proteção de pintura",
+      technology: "PPF",
+      edition: "Satin",
+    },
+    performance: {
+      thickness: "7,5 mil",
+      finish: "Acetinado",
+      selfHealing: "Por calor",
+      warranty: "10 anos",
+      warrantyDetails:
+        "Garantia do fabricante, sujeita às condições de aplicação, registro e cobertura.",
+    },
     description:
       "Produto de demonstração para testar a seleção e o atendimento. O nome da linha é referenciado no site do fabricante; preços, embalagens e estoque deste cadastro são ilustrativos.",
     technical:
@@ -279,9 +293,14 @@ export const products: Product[] = [
     },
     images: [
       {
+        url: "/images/nevada/ppf-nevada-satin.webp",
+        alt: "PPF Nevada Satin — composição ilustrativa com carro acetinado e iluminação ciano",
+        position: 0,
+      },
+      {
         url: "/images/ppf-satin.webp",
         alt: "PPF Nevada Satin",
-        position: 0,
+        position: 1,
       },
     ],
     variants: [
@@ -305,6 +324,20 @@ export const products: Product[] = [
     id: "cmv1n3xco000a48tb9iecs2fl",
     slug: "ppf-nevada-black",
     name: "PPF Nevada Black",
+    brand: "nevada",
+    artwork: {
+      headline: "Proteção de pintura",
+      technology: "PPF",
+      edition: "Black",
+    },
+    performance: {
+      thickness: "7,5 mil",
+      finish: "Black Piano",
+      selfHealing: "Por calor",
+      warranty: "10 anos",
+      warrantyDetails:
+        "Garantia do fabricante, sujeita às condições de aplicação, registro e cobertura.",
+    },
     description:
       "Produto de demonstração para testar a seleção e o atendimento. O nome da linha é referenciado no site do fabricante; preços, embalagens e estoque deste cadastro são ilustrativos.",
     technical:
@@ -323,9 +356,14 @@ export const products: Product[] = [
     },
     images: [
       {
+        url: "/images/nevada/ppf-nevada-black.webp",
+        alt: "PPF Nevada Black — composição ilustrativa com carro preto brilhante e iluminação ciano",
+        position: 0,
+      },
+      {
         url: "/images/ppf-black.webp",
         alt: "PPF Nevada Black",
-        position: 0,
+        position: 1,
       },
     ],
     variants: [
@@ -349,6 +387,18 @@ export const products: Product[] = [
     id: "cmv1n3xch000648tbipj8nul2",
     slug: "ppf-nevada-gloss",
     name: "PPF Nevada Gloss",
+    brand: "nevada",
+    artwork: {
+      headline: "Proteção de pintura",
+      technology: "PPF",
+      edition: "Gloss",
+    },
+    performance: {
+      thickness: null,
+      finish: "Brilhante",
+      selfHealing: null,
+      warranty: null,
+    },
     description:
       "Produto de demonstração para testar a seleção e o atendimento. O nome da linha é referenciado no site do fabricante; preços, embalagens e estoque deste cadastro são ilustrativos.",
     technical:
@@ -367,9 +417,14 @@ export const products: Product[] = [
     },
     images: [
       {
+        url: "/images/nevada/ppf-nevada-gloss.webp",
+        alt: "PPF Nevada Gloss — composição ilustrativa com carro branco de alto brilho e iluminação ciano",
+        position: 0,
+      },
+      {
         url: "/images/ppf-gloss.webp",
         alt: "PPF Nevada Gloss",
-        position: 0,
+        position: 1,
       },
     ],
     variants: [

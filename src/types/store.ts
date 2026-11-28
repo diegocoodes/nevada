@@ -26,6 +26,14 @@ export type FilmPerformance = {
   warrantyDetails?: string;
 };
 
+export type PpfPerformance = {
+  thickness: string | null;
+  finish: string;
+  selfHealing: string | null;
+  warranty: string | null;
+  warrantyDetails?: string;
+};
+
 export type Product = {
   brand?: "nevada" | "origin";
   id: string;
@@ -33,7 +41,7 @@ export type Product = {
   name: string;
   description: string;
   technical: string;
-  performance?: FilmPerformance;
+  performance?: FilmPerformance | PpfPerformance;
   artwork?: {
     headline: string;
     technology: string;
